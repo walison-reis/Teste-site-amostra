@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IM+Fell+English:ital@0;1&display=swap');
+
+
+.conteudo {
+    border-top: 0.4px solid white;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: "DM Serif Display", serif;
+}
+
+.conteudo h1 {
+    font-size: 2.5em;
+    color: #f1f5f9;
+}
+
+.subtitulo {
+    font-size: 1.1em;
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin: 0 auto;
+    max-width: 1000px;
+    margin-top: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(45px);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+.item {
+    display: flex;
+    flex-direction: row;
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #f97316;
+    gap: 10px;
+}
+
+.card h3 {
+    font-size: 1.2em;
+    color: #f8fafc;
+    margin-bottom: 8px;
+}
+
+.card p {
+    margin-bottom: 16px;
+    font-size: 1.15em;
+    color: #cbd5e1;
+    padding: 10px; ;
+}
+
+.card a {
+    text-decoration: none;
+    color: #9583b6;
+    font-weight: bold;
+    font-size: 1.15em;
+}
+.card a:hover{
+    text-decoration: none;
+}

@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IM+Fell+English:ital@0;1&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-size: 100%;
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    color: white;
+    min-height: 100vh;
+    font-family: "IM Fell English", serif;
+}
+
+
+
+
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    justify-content: space-between;
+    padding: 20px 5%;
+}
+
+
+.cabecalho-imagem {
+    height: 100px;
+}
+
+
+.cabecalho-menu {
+    display: flex;
+    gap: 34px;
+}
+
+
+.cabecalho-menu-lista {
+    display: flex;
+    gap: 50px;
+}
+
+
+.cabecalho-menu-item {
+    color: white;
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: large;
+    transition: color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.cabecalho-menu-item:hover {
+    color: #8EAAFB;
+    box-shadow: 0 2px 0 0 currentColor;
+}
+
+
+.botao-sair {
+    padding: 15px 20px;
+    background: rgba(149, 131, 182, 0.55);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    color: white;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.botao-sair:hover {
+    transform: translateY(-5px);
+    background-color: rgba(149, 131, 182, 0.70);
+}
+
+
+h1, h2 {
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    line-height: 1.2;
+    font-size: 30px;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.conteudo {
+    border-top: 0.4px solid white;
+}

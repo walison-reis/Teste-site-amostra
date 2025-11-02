@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IM+Fell+English:ital@0;1&display=swap');
+
+
+
+.conteudo-principal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.conteudo-principal-escrito {
+    margin-top: 120px;
+}
+
+.conteudo-principal-escrito-imagem {
+    margin-top: 110px;
+    border-radius: 50%;
+}
+
+.conteudo-principal-escrito-titulo {
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    line-height: 1.2;
+    text-align: center;
+    white-space: pre-line;
+    font-size: 100px;
+}
+
+.conteudo-secundario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.conteudo-secundario-paragráfo {
+    border-top: 0.4px solid white;
+    padding-top: 48px;
+    font-size: 20px;
+}
